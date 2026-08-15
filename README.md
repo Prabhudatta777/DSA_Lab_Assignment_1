@@ -12,5 +12,5 @@
 
 ## How to Compile & Run
 Navigate into any question directory using the terminal and run:
-gcc -Wall -Wextra main.c -o solution.exe
+gcc -Wall -Wextra main.c -o solution.exe;
 .\solution.exe
