@@ -1,0 +1,14 @@
+# Executables
+*.exe
+*.out
+*.o
+q1
+q2
+q3
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
